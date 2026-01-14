@@ -1,0 +1,18 @@
+{
+  "name": "claude-lsp-servers",
+  "description": "Working LSP language servers for Claude Code - TypeScript, Python",
+  "owner": {
+    "name": "ZHUBoer",
+    "url": "https://github.com/ZHUBoer",
+    "email": "1543865065@qq.com"
+  },
+  "plugins": [
+    {
+      "name": "lsp-servers",
+      "description": "Language servers for TypeScript, Python (Pyright)",
+      "version": "1.0.0",
+      "source": "./plugins/lsp-servers",
+      "tags": ["lsp", "typescript", "python", "code-intelligence"]
+    }
+  ]
+}

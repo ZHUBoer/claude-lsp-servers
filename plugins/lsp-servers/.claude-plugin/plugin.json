@@ -1,0 +1,13 @@
+{
+  "name": "lsp-servers",
+  "version": "1.0.0",
+  "description": "Language servers for TypeScript, Python (Pyright)",
+  "author": {
+    "name": "ZHUBoer",
+    "email": "1543865065@qq.com",
+    "url": "https://github.com/ZHUBoer"
+  },
+  "repository": "https://github.com/ZHUBoer/claude-lsp-servers",
+  "license": "MIT",
+  "keywords": ["lsp", "typescript", "python", "language-server", "code-intelligence"]
+}
